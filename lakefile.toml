@@ -1,0 +1,19 @@
+name = "ProofPermanentDeterminantCoefficientSigns"
+version = "0.1.0"
+defaultTargets = ["Result"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Result"
+roots = ["Result"]
+globs = ["Result"]
+
+[[lean_lib]]
+name = "QuinticPermanent"
+srcDir = "verification/permanent"
+roots = ["PermanentCoefficientSigns", "PermanentThreeColour"]
+globs = ["PermanentCoefficientSigns", "PermanentThreeColour"]
